@@ -10,8 +10,8 @@
 
 * **Product Owner:** Carmen Fernández González
 * **Scrum Master:** Ignacio Gutiérrez Sánchez
-* **Experto Git:** Diego Alonso Arceiz
-* **Desarrollo/Investigación:** Bryan Xavier Quilumba Farinango
+* **Experto Git:** Bryan Xavier Quilumba Farinango
+* **Desarrollo/Investigación:** Diego Alonso
 
 ---
 
@@ -62,4 +62,6 @@
 ## 📚 Referencias
 
 [Enunciado del sprint 1.](https://docs.google.com/document/d/1F7Z9o7gIH7cNecSsH9LbJ4Y794GUnp_ywekYa-M6OS8/edit?tab=t.waqgg5v03gko#heading=h.fpklxblc78cm)
+
+
 [Creación de una wiki en GitHub.](https://www.getguru.com/es/reference/how-to-use-github-wiki-a-comprehensive-guide)
