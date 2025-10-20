@@ -34,7 +34,6 @@ graph TD
         
         F --"Audio Descriptivo"--> G["Output: Altavoz de Hueso"];
 
-        %% --- MODIFICACIÓN AQUÍ ---
         subgraph PRIV ["Bucle de Privacidad<br/>(Datos Volátiles)"]
             direction TB
             PRIV_SPACER( )
