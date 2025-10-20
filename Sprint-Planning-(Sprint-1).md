@@ -46,15 +46,15 @@
 * **[Tarea]** Selección de los 3 aspectos de privacidad a desarrollar:
     * *Justificación:* Cumplir con el requisito de la entrega de profundizar en los temas más relevantes para nuestro proyecto.
     * *Acción:* El equipo decidirá y seleccionará 3 temas de la lista propuesta (Mapa de datos, IA Act, EIPD, etc.).
-* **[Tarea]** Desarrollo del Aspecto 1: [Nombre del aspecto a definir por el miembro encargado]
-    * *Justificación:* _________________________ (Falta por rellenar)
-    * *Acción:* _________________________ 
-* **[Tarea]** Desarrollo del Aspecto 2: [...]
-    * *Justificación:* _________________________ 
-    * *Acción:* _________________________ 
-* **[Tarea]** Desarrollo del Aspecto 3: [...]
-    * *Justificación:* _________________________
-    * *Acción:* _________________________ 
+* **[Tarea]** Desarrollo del Aspecto 1: Mapa de datos y minimización
+    * *Justificación:* Solo procesar los datos necesarios protege la privacidad y cumple GDPR.
+    * *Acción:* Clasificar datos, aplicar procesamiento local y borrado inmediato.
+* **[Tarea]** Desarrollo del Aspecto 2: Cumplimiento IA Act
+    * *Justificación:* Sistema de alto riesgo; se requiere supervisión humana y transparencia.
+    * *Acción:* Documentar modelo, registrar sistema, evaluar sesgos y mantener control humano.
+* **[Tarea]** Desarrollo del Aspecto 3: Retención y borrado de datos
+    * *Justificación:* Evita almacenamiento innecesario y protege a usuarios y terceros.
+    * *Acción:* Procesamiento temporal, eliminación automática de datos y modo privacidad reforzada.
 
 
 ---
