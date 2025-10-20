@@ -4,6 +4,8 @@ Bienvenido al repositorio central de documentación de **Grupo 1 - Cegados por l
 
 **Nuestro objetivo:** Un sistema de inteligencia artificial que convierte la grabación de unas gafas en descripciones en tiempo real para personas con discapacidad visual.
 
+**[Diagrama de la Arquitectura](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Arquitectura-del-Sistema-de-las-Gafas-(diagrama))**
+
 ---
 
 ## 📄 Documentación del Proyecto
