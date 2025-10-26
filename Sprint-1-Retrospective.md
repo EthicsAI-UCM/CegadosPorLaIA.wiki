@@ -1,7 +1,4 @@
 # **Sprint Retrospective – Sprint 1: "Especificación, Diseño y Privacidad"**  
-**Formato:** Five Lenses Retrospective (Qué funcionó bien, Qué no funcionó, Ideas de mejora, Sorpresas, Aprendizajes)
-
----
 
 ## 1️⃣ **Qué funcionó bien**
 - Coordinación y reparto de tareas eficiente, cumpliendo los plazos establecidos.  
