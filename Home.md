@@ -38,8 +38,8 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 * **Documentos:**
     * [Sprint 1 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-Planning-(Sprint-1))
     * [Presentación]*(Próximamente)*
-    * [Sprint 1 - Review](Sprint-1-Review) *(Próximamente)*
-    * [Sprint 1 - Retrospective](Sprint-1-Retrospective) *(Próximamente)*
+    * [Sprint 1 - Review](Sprint-1-Review) 
+    * [Sprint 1 - Retrospective](Sprint-1-Retrospective)
 
 ---
 
