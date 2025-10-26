@@ -24,14 +24,6 @@
 
 ---
 
-## 4️⃣ **Sorpresas**
-- La claridad del mock-up ayudó a que los conceptos complejos se comprendieran rápidamente en clase.  
-- Preguntas del debate hicieron evidente la necesidad de explicitar la privacidad y supervisión humana.  
-- La documentación del análisis de privacidad resultó más completa de lo previsto, generando confianza en el equipo y los evaluadores.
-
-
----
-
 ## ✅ **Conclusión**
 El sprint permitió consolidar la especificación del proyecto y los análisis de privacidad, destacando la efectividad del trabajo en equipo y la documentación.  
 Para los próximos sprints, se enfocará en **validación técnica**, **planificación anticipada** y **ensayos de presentación**, garantizando que los resultados se comuniquen de manera clara y segura ante cualquier audiencia.
