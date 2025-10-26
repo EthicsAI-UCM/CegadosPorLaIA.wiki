@@ -1,7 +1,4 @@
 ## 🧾 Sprint Review - Sprint 1: *“Especificación, Diseño y Privacidad”*  
-**Duración del Sprint:** 08/10/2025 – 21/10/2025  
-**Proyecto:** Cegados por la IA  
-**Equipo:** Grupo 1  
 
 ### 🎯 Revisión del Objetivo del Sprint  
 El objetivo de este sprint consistía en reforzar la especificación del proyecto mediante la creación de **mock-ups funcionales**, un **análisis de privacidad exhaustivo**, y la consolidación metodológica del equipo bajo la filosofía **Scrum**.  
