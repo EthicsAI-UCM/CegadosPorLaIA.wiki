@@ -28,7 +28,7 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 
 * **Objetivo:** Definir la idea inicial, el alcance y los actores.
 * **Documentos:**
-    * [Resultados del Sprint 0 (ver Especificación v0.1)](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/Especificaci%C3%B3n%20v0.1.pdf)
+    * [Resultados del Sprint 0 (ver Especificación v0.1)](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Especificaci%C3%B3n%20v0.1.pdf)
     * [Sprint 0 - Review](Sprint-0-Review) 
     * [Sprint 0 - Retrospective](Sprint-0-Retrospective)
 ---
