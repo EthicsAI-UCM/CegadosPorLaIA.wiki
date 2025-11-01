@@ -19,7 +19,7 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 
 ---
 
-###[text](url) Sprint 0: Definición
+### Sprint 0: Definición
 
 * **Objetivo:** Definir la idea inicial, el alcance y los actores.
 * **Documentos:**
