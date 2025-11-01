@@ -35,7 +35,7 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
     * [Sprint 1 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-Planning-(Sprint-1))
     * [Especificación v1.0](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Especificaci%C3%B3n%20v1.0.pdf)
     * [Análisis de privacidad y cumplimiento normativo v1.1](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/An%C3%A1lisis%20de%20Privacidad%20y%20Cumplimiento%20Normativo%20v1.1.pdf)
-    * [Mockup: Diagrama de la Arquitectura](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Arquitectura-del-Sistema-de-las-Gafas-(diagrama))
+    * [Mockup: Diagrama de la Arquitectura](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Diagrama-del-Sistema-de-las-Gafas)
     * [Mockup: App de las Gafas](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/App-de-las-gafas)
     * [Entrega - Sprint 1](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Entrega%20-%20Sprint%201.pdf)
     * [Presentación](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Presentaci%C3%B3n%20-%20Sprint%201.pdf)
