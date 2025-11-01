@@ -32,7 +32,7 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 
 * **Objetivo:** Reforzar la especificación, crear mock-ups de bajo nivel y realizar un análisis de privacidad exhaustivo.
 * **Documentos:**
-    * [Sprint 1 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-Planning-(Sprint-1))
+    * [Sprint 1 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-1-Planning)
     * [Especificación v1.0](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Especificaci%C3%B3n%20v1.0.pdf)
     * [Análisis de privacidad y cumplimiento normativo v1.1](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/An%C3%A1lisis%20de%20Privacidad%20y%20Cumplimiento%20Normativo%20v1.1.pdf)
     * [Mockup: Diagrama de la Arquitectura](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Diagrama-del-Sistema-de-las-Gafas)
