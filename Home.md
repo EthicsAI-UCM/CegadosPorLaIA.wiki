@@ -4,11 +4,6 @@ Bienvenido al repositorio central de documentación de **Grupo 1 - Cegados por l
 
 **Nuestro objetivo:** Un sistema de inteligencia artificial que convierte la grabación de unas gafas en descripciones en tiempo real para personas con discapacidad visual.
 
-**[Diagrama de la Arquitectura](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Arquitectura-del-Sistema-de-las-Gafas-(diagrama))**
-
-**[App de las Gafas (configurador)](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/App-de-las-gafas)**
-
----
 
 ## 📄 Documentación del Proyecto
 
@@ -24,7 +19,7 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 
 ---
 
-### Sprint 0: Definición
+###[text](url) Sprint 0: Definición
 
 * **Objetivo:** Definir la idea inicial, el alcance y los actores.
 * **Documentos:**
@@ -38,10 +33,19 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 * **Objetivo:** Reforzar la especificación, crear mock-ups de bajo nivel y realizar un análisis de privacidad exhaustivo.
 * **Documentos:**
     * [Sprint 1 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-Planning-(Sprint-1))
-    * [Presentación]*(Próximamente)*
+    * [Especificación v1.0](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Especificaci%C3%B3n%20v1.0.pdf)
+    * [Análisis de privacidad y cumplimiento normativo v1.1](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/An%C3%A1lisis%20de%20Privacidad%20y%20Cumplimiento%20Normativo%20v1.1.pdf)
+    * [Mockup: Diagrama de la Arquitectura](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Arquitectura-del-Sistema-de-las-Gafas-(diagrama))
+    * [Mockup: App de las Gafas](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/App-de-las-gafas)
+    * [Entrega - Sprint 1](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Entrega%20-%20Sprint%201.pdf)
+    * [Presentación](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Presentaci%C3%B3n%20-%20Sprint%201.pdf)
     * [Sprint 1 - Review](Sprint-1-Review) 
     * [Sprint 1 - Retrospective](Sprint-1-Retrospective)
 
 ---
 
-*(Esta página se actualizará al inicio y final de cada Sprint)*
+### Sprint 2: "Propiedad Intelectual"
+
+* **Objetivo:** 
+* **Documentos:**
+    * 
