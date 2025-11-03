@@ -11,7 +11,7 @@ Aquí encontrarás todos los artefactos, análisis y documentos de planificació
 
 ### Documentos Fundacionales
 
-* [Especificación v1.0](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/Especificaci%C3%B3n%20v1.0.pdf) - Documento inicial del proyecto.
+* [Especificación v1.0](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Especificaci%C3%B3n%20v1.0.pdf) - Documento inicial del proyecto.
 
 ### Sprints de Desarrollo
 
