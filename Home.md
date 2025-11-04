@@ -46,6 +46,8 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
 
 ### Sprint 2: "Propiedad Intelectual"
 
-* **Objetivo:** 
+* **Objetivo:** Analizar riesgos y límites, aplicar el tema de Propiedad Intelectual y cubrir lo hablado en el debate anterior.
 * **Documentos:**
-    * 
+    * [Acta de Debate y Respuestas](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Acta%20de%20Debate%20y%20Respuestas%20v2.0.pdf)
+    * [Análisis de Riesgos y Límites](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/An%C3%A1lisis%20de%20Riesgos%20y%20L%C3%ADmites%20v2.0.pdf)
+    * [Propiedad Intelectual](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Propiedad%20Intelectual%20v2.1.pdf)
