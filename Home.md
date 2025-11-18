@@ -52,3 +52,12 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
     * [Acta de Debate y Respuestas](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Acta%20de%20Debate%20y%20Respuestas%20v2.0.pdf)
     * [Análisis de Riesgos y Límites](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/An%C3%A1lisis%20de%20Riesgos%20y%20L%C3%ADmites%20v2.0.pdf)
     * [Propiedad Intelectual](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/Propiedad%20Intelectual%20v2.1.pdf)
+    * [Sprint 2 - Review](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-2-Review)
+    * [Sprint 2 - Retrospective](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-2-Retrospective)
+
+---
+
+### Sprint 3: "Desafíos éticos"
+
+* [Sprint 3 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-Planning-%E2%80%93-Sprint-3)
+* [Desafíos éticos](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/sprint3/Desaf%C3%ADos%20%C3%A9ticos%20v3.0.pdf)
