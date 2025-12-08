@@ -18,7 +18,7 @@
 
 ## 3️⃣ Ideas de Mejora (Start Doing)
 
-| Tarea de Mejora | Impacto | Responsable (Ejemplo) |
+| Tarea de Mejora | Impacto | Responsable |
 | :--- | :--- | :--- |
 | **Auditoría de Coherencia:** Revisión cruzada de todos los documentos (incluyendo PI y Riesgos) para eliminar cualquier mención a procesamiento en servidor/nube. | Alta (Credibilidad) | Experto Git |
 | **Refuerzo de Cifras:** Revisar y justificar el cálculo de FLOPS, tiempo de entrenamiento y coste con una metodología más rigurosa. | Alta (Viabilidad Económica) | Scrum Master |
