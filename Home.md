@@ -67,3 +67,13 @@ Organizamos nuestro trabajo en Sprints. Cada sprint tiene su propia planificaci�
     * [Profundización tras debate del Sprint 2](https://github.com/EthicsAI-UCM/CegadosPorLaIA/blob/main/docu/sprint3/Profundizaci%C3%B3n%20tras%20Debate%20Sprint%202%20v3.0.pdf)
     * [Sprint 3 - Review](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-3-Review)
     * [Sprint 3 - Retrospective](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-3-Retrospective)
+
+---
+
+### Sprint 4: "Implicaciones Sociales"
+
+* **Objetivo:** Este sprint se centra en la conclusión del bloque de Implicaciones Sociales de la IA y en la consolidación de la documentación final del proyecto para su entrega.
+* **Documentos:**
+    * [Sprint 4 - Planning](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-Planning-%E2%80%93-Sprint-4)
+    * [Sprint 4 - Review](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-4-Review)
+    * [Sprint 4 - Retrospective](https://github.com/EthicsAI-UCM/CegadosPorLaIA/wiki/Sprint-4-Retrospective)
