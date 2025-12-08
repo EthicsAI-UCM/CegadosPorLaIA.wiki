@@ -21,14 +21,14 @@ Este sprint se centra en la conclusión del bloque de Implicaciones Sociales de 
 
 Para considerar el Sprint como completado, se deben cumplir los siguientes requisitos:
 
-El **Documento de Implicaciones Sociales** (incluyendo Sesgos, Impacto Ambiental y Laboral) está finalizado y entregado en el campus.
+* El **Documento de Implicaciones Sociales** (incluyendo Sesgos, Impacto Ambiental y Laboral) está finalizado y entregado en el campus.
 
-Se incluye un **Análisis de Sesgos** que demuestre la comprensión de métricas de equidad (**Disparate Impact**) y una estrategia de mitigación alineada con AIF360. 
+* Se incluye un **Análisis de Sesgos** que demuestre la comprensión de métricas de equidad (**Disparate Impact**) y una estrategia de mitigación alineada con AIF360. 
 
-Se presenta una **Justificación ambiental** documentada sobre cómo la estrategia de **Edge AI** reduce la huella de carbono y el uso de recursos (agua, electricidad). 
+* Se presenta una **Justificación ambiental** documentada sobre cómo la estrategia de **Edge AI** reduce la huella de carbono y el uso de recursos (agua, electricidad). 
 
-La sección de **Impacto Laboral y Propuestas Legales** evalúa la viabilidad de su aplicación al modelo de negocio de "Cegados por la IA". 
+* La sección de **Impacto Laboral y Propuestas Legales** evalúa la viabilidad de su aplicación al modelo de negocio de "Cegados por la IA". 
 
-Se habrá realizado una **revisión final de coherencia documental** que **elimina todas las referencias a "servidor"** o "nube" incompatibles con el procesamiento local (corrigiendo la inconsistencia del Sprint 3).
+* Se habrá realizado una **revisión final de coherencia documental** que **elimina todas las referencias a "servidor"** o "nube" incompatibles con el procesamiento local (corrigiendo la inconsistencia del Sprint 3).
 
-La **Entrega Final del Proyecto (documentación consolidada)** está subida en formato PDF en el campus con la nomenclatura requerida.
+* La **Entrega Final del Proyecto (documentación consolidada)** está subida en formato PDF en el campus con la nomenclatura requerida.
